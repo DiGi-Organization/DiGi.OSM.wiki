@@ -1,5 +1,3 @@
-# DiGi.OSM Wiki
-
 OpenStreetMap (OSM) data downloader and parser, facilitating the retrieval of streets, building footprints, and geographic nodes.
 
 * **Target Framework:** `netstandard2.0`
